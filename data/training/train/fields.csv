@@ -1,0 +1,701 @@
+field_id,lat,lon,crop_type,growth_stage,stress_level,season,year
+0,31.1188,79.3874,Soybean,Seedling,Healthy,Rabi,2024
+1,29.666,80.5331,Soybean,Maturity,Healthy,Rabi,2024
+2,28.781,79.8898,Soybean,Flowering,Mild Stress,Kharif,2024
+3,31.2038,79.7087,Soybean,Maturity,Mild Stress,Kharif,2024
+4,30.783,78.8182,Wheat,Flowering,Mild Stress,Kharif,2024
+5,31.2872,78.3803,Maize,Vegetative,Healthy,Rabi,2024
+6,31.4029,79.9839,Cotton,Vegetative,Healthy,Rabi,2024
+7,29.3854,78.3878,Rice,Vegetative,Severe Stress,Rabi,2024
+8,31.2903,79.1186,Wheat,Flowering,Moderate Stress,Rabi,2024
+9,29.6077,78.9195,Soybean,Seedling,Moderate Stress,Kharif,2024
+10,29.1334,77.0737,Maize,Flowering,Healthy,Kharif,2024
+11,30.7579,80.2023,Wheat,Vegetative,Mild Stress,Rabi,2024
+12,29.5174,79.4222,Rice,Maturity,Healthy,Kharif,2024
+13,28.2851,80.8186,Cotton,Flowering,Severe Stress,Rabi,2024
+14,31.2872,77.0049,Wheat,Vegetative,Mild Stress,Rabi,2024
+15,28.7588,79.4758,Maize,Vegetative,Moderate Stress,Kharif,2024
+16,30.9312,79.1689,Cotton,Flowering,Moderate Stress,Kharif,2024
+17,28.3224,79.9118,Maize,Maturity,Healthy,Rabi,2024
+18,30.2313,77.6641,Wheat,Vegetative,Mild Stress,Rabi,2024
+19,30.1307,79.5404,Rice,Flowering,Mild Stress,Rabi,2024
+20,31.4515,77.0084,Soybean,Vegetative,Moderate Stress,Rabi,2024
+21,29.3615,79.1656,Soybean,Seedling,Healthy,Kharif,2024
+22,30.5284,79.3082,Cotton,Flowering,Mild Stress,Rabi,2024
+23,28.5464,79.6066,Maize,Seedling,Healthy,Rabi,2024
+24,28.663,78.7822,Maize,Flowering,Healthy,Rabi,2024
+25,30.8925,77.8022,Soybean,Vegetative,Healthy,Kharif,2024
+26,31.7778,79.5669,Wheat,Vegetative,Healthy,Rabi,2024
+27,31.4393,77.14,Soybean,Maturity,Severe Stress,Kharif,2024
+28,29.5674,80.5827,Wheat,Seedling,Healthy,Kharif,2024
+29,31.2866,78.8461,Wheat,Flowering,Moderate Stress,Kharif,2024
+30,28.9232,80.6627,Soybean,Maturity,Healthy,Rabi,2024
+31,28.8748,77.7314,Soybean,Seedling,Healthy,Rabi,2024
+32,31.1779,78.1125,Soybean,Flowering,Mild Stress,Rabi,2024
+33,29.5384,78.8365,Maize,Flowering,Moderate Stress,Kharif,2024
+34,28.0948,80.3398,Wheat,Vegetative,Healthy,Kharif,2024
+35,29.1513,77.3731,Soybean,Maturity,Healthy,Kharif,2024
+36,29.261,77.5328,Maize,Maturity,Moderate Stress,Kharif,2024
+37,30.7136,79.3711,Soybean,Vegetative,Mild Stress,Kharif,2024
+38,30.6817,79.5673,Wheat,Flowering,Healthy,Kharif,2024
+39,31.6522,79.2885,Cotton,Seedling,Moderate Stress,Kharif,2024
+40,31.1329,80.213,Cotton,Maturity,Healthy,Kharif,2024
+41,29.9329,80.9476,Wheat,Maturity,Severe Stress,Rabi,2024
+42,30.0692,78.6524,Wheat,Vegetative,Healthy,Kharif,2024
+43,31.4056,77.3371,Cotton,Vegetative,Healthy,Kharif,2024
+44,29.1277,78.2722,Cotton,Vegetative,Moderate Stress,Rabi,2024
+45,31.6397,79.869,Cotton,Flowering,Mild Stress,Rabi,2024
+46,31.4074,80.2688,Cotton,Maturity,Healthy,Kharif,2024
+47,31.9356,80.639,Cotton,Flowering,Moderate Stress,Kharif,2024
+48,29.4211,79.73,Rice,Flowering,Mild Stress,Kharif,2024
+49,28.8923,79.1827,Wheat,Seedling,Mild Stress,Kharif,2024
+50,30.5397,80.4357,Cotton,Seedling,Healthy,Rabi,2024
+51,30.5411,77.1662,Wheat,Vegetative,Moderate Stress,Kharif,2024
+52,31.3871,80.3278,Maize,Vegetative,Mild Stress,Rabi,2024
+53,28.8189,79.2661,Soybean,Vegetative,Mild Stress,Kharif,2024
+54,30.2506,80.0488,Soybean,Flowering,Moderate Stress,Kharif,2024
+55,30.2458,80.3962,Rice,Vegetative,Mild Stress,Rabi,2024
+56,31.4181,79.7327,Soybean,Maturity,Severe Stress,Kharif,2024
+57,30.1217,79.6511,Maize,Vegetative,Moderate Stress,Kharif,2024
+58,29.7107,79.3843,Maize,Flowering,Moderate Stress,Rabi,2024
+59,30.8768,79.981,Soybean,Seedling,Mild Stress,Rabi,2024
+60,31.8148,79.5684,Cotton,Vegetative,Healthy,Kharif,2024
+61,29.8093,77.1727,Rice,Maturity,Moderate Stress,Rabi,2024
+62,28.4504,80.7359,Wheat,Flowering,Mild Stress,Rabi,2024
+63,28.272,77.7752,Rice,Maturity,Moderate Stress,Rabi,2024
+64,29.0241,79.6033,Cotton,Flowering,Mild Stress,Kharif,2024
+65,31.2861,77.1143,Soybean,Vegetative,Mild Stress,Kharif,2024
+66,30.0909,78.1664,Soybean,Vegetative,Severe Stress,Kharif,2024
+67,28.8773,78.7155,Rice,Flowering,Mild Stress,Kharif,2024
+68,29.9146,77.1786,Cotton,Flowering,Moderate Stress,Kharif,2024
+69,29.8253,80.5764,Wheat,Vegetative,Mild Stress,Rabi,2024
+70,30.2685,79.2446,Soybean,Flowering,Mild Stress,Rabi,2024
+71,30.3635,80.6528,Maize,Flowering,Healthy,Rabi,2024
+72,29.175,78.1094,Wheat,Flowering,Mild Stress,Rabi,2024
+73,28.7249,80.2412,Maize,Seedling,Healthy,Rabi,2024
+74,29.4672,78.6108,Cotton,Seedling,Healthy,Kharif,2024
+75,30.1017,79.766,Wheat,Flowering,Moderate Stress,Kharif,2024
+76,29.316,78.5658,Wheat,Maturity,Moderate Stress,Kharif,2024
+77,31.8575,77.4582,Rice,Vegetative,Moderate Stress,Rabi,2024
+78,30.1885,77.1631,Wheat,Maturity,Moderate Stress,Rabi,2024
+79,31.7332,78.334,Wheat,Seedling,Healthy,Kharif,2024
+80,30.886,77.3525,Maize,Maturity,Severe Stress,Rabi,2024
+81,29.1455,80.057,Rice,Flowering,Mild Stress,Rabi,2024
+82,30.1292,77.3035,Maize,Maturity,Mild Stress,Kharif,2024
+83,28.4229,79.6592,Cotton,Maturity,Moderate Stress,Kharif,2024
+84,30.7519,80.1698,Rice,Seedling,Healthy,Kharif,2024
+85,31.354,80.7983,Wheat,Seedling,Moderate Stress,Kharif,2024
+86,28.2665,80.9043,Maize,Vegetative,Healthy,Rabi,2024
+87,30.2278,79.6232,Rice,Vegetative,Mild Stress,Kharif,2024
+88,30.9745,80.9432,Soybean,Maturity,Mild Stress,Kharif,2024
+89,31.2021,78.0152,Rice,Flowering,Mild Stress,Rabi,2024
+90,31.291,80.7242,Wheat,Flowering,Healthy,Kharif,2024
+91,28.4714,80.833,Soybean,Flowering,Severe Stress,Rabi,2024
+92,28.2942,77.891,Rice,Flowering,Moderate Stress,Rabi,2024
+93,28.3402,77.88,Cotton,Flowering,Moderate Stress,Rabi,2024
+94,30.1528,80.1687,Cotton,Maturity,Moderate Stress,Rabi,2024
+95,29.5915,80.8121,Soybean,Seedling,Severe Stress,Rabi,2024
+96,31.7959,80.7605,Wheat,Maturity,Moderate Stress,Kharif,2024
+97,31.497,77.684,Cotton,Vegetative,Healthy,Kharif,2024
+98,30.6145,77.0755,Soybean,Maturity,Mild Stress,Kharif,2024
+99,30.5086,78.3455,Soybean,Flowering,Healthy,Rabi,2024
+100,28.1471,80.6173,Rice,Maturity,Healthy,Rabi,2024
+101,29.3154,79.614,Wheat,Maturity,Moderate Stress,Kharif,2024
+102,30.2818,77.3697,Rice,Seedling,Moderate Stress,Rabi,2024
+103,28.7516,78.0451,Wheat,Vegetative,Healthy,Rabi,2024
+104,29.3256,80.909,Cotton,Seedling,Mild Stress,Rabi,2024
+105,31.2383,79.2146,Wheat,Flowering,Mild Stress,Kharif,2024
+106,29.5317,80.7769,Wheat,Flowering,Healthy,Rabi,2024
+107,29.0604,79.2822,Maize,Seedling,Moderate Stress,Rabi,2024
+108,30.6471,79.8845,Maize,Maturity,Mild Stress,Kharif,2024
+109,29.6442,77.6625,Maize,Vegetative,Healthy,Rabi,2024
+110,29.7334,78.1065,Maize,Seedling,Mild Stress,Kharif,2024
+111,28.6852,80.8621,Cotton,Seedling,Mild Stress,Kharif,2024
+112,30.9114,77.735,Rice,Maturity,Healthy,Rabi,2024
+113,31.0207,77.8582,Cotton,Seedling,Healthy,Rabi,2024
+114,31.3585,78.4415,Soybean,Seedling,Moderate Stress,Rabi,2024
+115,31.329,78.8373,Cotton,Seedling,Moderate Stress,Kharif,2024
+116,31.0197,77.9085,Wheat,Seedling,Severe Stress,Rabi,2024
+117,31.2562,80.8156,Maize,Vegetative,Mild Stress,Kharif,2024
+118,29.261,80.7649,Maize,Vegetative,Mild Stress,Rabi,2024
+119,28.0355,77.1465,Wheat,Flowering,Severe Stress,Rabi,2024
+120,28.1962,77.4341,Cotton,Vegetative,Healthy,Kharif,2024
+121,28.6367,77.0604,Rice,Maturity,Severe Stress,Kharif,2024
+122,28.416,80.0785,Cotton,Seedling,Healthy,Rabi,2024
+123,31.0818,80.2851,Wheat,Seedling,Healthy,Kharif,2024
+124,29.4641,78.2163,Cotton,Seedling,Mild Stress,Kharif,2024
+125,30.7582,80.6267,Rice,Flowering,Healthy,Kharif,2024
+126,28.8786,78.4048,Cotton,Vegetative,Moderate Stress,Kharif,2024
+127,30.3193,79.0814,Maize,Maturity,Severe Stress,Rabi,2024
+128,31.7228,79.9485,Soybean,Vegetative,Mild Stress,Rabi,2024
+129,29.674,77.1537,Maize,Vegetative,Mild Stress,Rabi,2024
+130,28.1162,79.471,Wheat,Maturity,Moderate Stress,Kharif,2024
+131,30.2504,79.2385,Cotton,Maturity,Moderate Stress,Kharif,2024
+132,28.8742,79.502,Soybean,Maturity,Severe Stress,Kharif,2024
+133,29.6024,78.9313,Cotton,Flowering,Healthy,Rabi,2024
+134,30.1399,77.5218,Cotton,Seedling,Moderate Stress,Rabi,2024
+135,29.9477,77.7775,Soybean,Seedling,Healthy,Kharif,2024
+136,29.0672,77.4682,Cotton,Maturity,Moderate Stress,Rabi,2024
+137,29.8374,80.6305,Soybean,Vegetative,Mild Stress,Rabi,2024
+138,31.291,80.7872,Rice,Flowering,Mild Stress,Rabi,2024
+139,29.3132,78.888,Rice,Seedling,Moderate Stress,Rabi,2024
+140,28.9789,80.5645,Rice,Seedling,Mild Stress,Rabi,2024
+141,29.1776,79.232,Maize,Vegetative,Healthy,Rabi,2024
+142,30.8164,79.7308,Cotton,Vegetative,Moderate Stress,Kharif,2024
+143,31.9414,78.4727,Wheat,Seedling,Healthy,Rabi,2024
+144,30.8093,80.1409,Soybean,Maturity,Mild Stress,Rabi,2024
+145,30.3344,77.1704,Cotton,Seedling,Severe Stress,Kharif,2024
+146,29.4692,79.344,Maize,Maturity,Healthy,Kharif,2024
+147,28.4634,78.1659,Cotton,Seedling,Mild Stress,Rabi,2024
+148,28.2033,78.172,Maize,Seedling,Moderate Stress,Kharif,2024
+149,31.1208,80.2795,Wheat,Vegetative,Healthy,Rabi,2024
+150,29.8441,78.8775,Wheat,Seedling,Mild Stress,Rabi,2024
+151,29.6874,77.0765,Soybean,Flowering,Mild Stress,Kharif,2024
+152,31.4124,79.9311,Wheat,Flowering,Moderate Stress,Kharif,2024
+153,29.1516,80.6241,Soybean,Seedling,Healthy,Kharif,2024
+154,30.5245,77.493,Wheat,Flowering,Healthy,Rabi,2024
+155,28.6744,77.0742,Maize,Seedling,Mild Stress,Kharif,2024
+156,30.6972,80.7267,Wheat,Seedling,Severe Stress,Kharif,2024
+157,28.0705,78.7828,Soybean,Vegetative,Healthy,Kharif,2024
+158,30.1942,80.1513,Rice,Flowering,Severe Stress,Rabi,2024
+159,31.9562,80.3238,Soybean,Maturity,Healthy,Rabi,2024
+160,30.7195,80.9905,Maize,Maturity,Healthy,Rabi,2024
+161,30.7966,78.1171,Rice,Seedling,Healthy,Kharif,2024
+162,28.2245,78.453,Cotton,Seedling,Healthy,Kharif,2024
+163,31.7912,77.9986,Rice,Seedling,Healthy,Rabi,2024
+164,28.7528,79.34,Wheat,Vegetative,Mild Stress,Rabi,2024
+165,30.0619,78.0909,Soybean,Maturity,Moderate Stress,Rabi,2024
+166,31.9948,80.6772,Wheat,Seedling,Severe Stress,Rabi,2024
+167,28.3331,79.5371,Cotton,Flowering,Moderate Stress,Kharif,2024
+168,30.0302,78.3686,Rice,Maturity,Healthy,Rabi,2024
+169,30.7683,77.8065,Rice,Vegetative,Healthy,Rabi,2024
+170,30.61,78.6624,Soybean,Vegetative,Moderate Stress,Kharif,2024
+171,28.3281,79.1071,Rice,Seedling,Healthy,Kharif,2024
+172,28.0395,78.224,Wheat,Seedling,Healthy,Rabi,2024
+173,30.7654,77.3226,Cotton,Seedling,Healthy,Rabi,2024
+174,30.7637,80.1971,Wheat,Vegetative,Mild Stress,Rabi,2024
+175,31.4257,80.0784,Maize,Maturity,Mild Stress,Rabi,2024
+176,31.3328,78.2942,Wheat,Maturity,Mild Stress,Kharif,2024
+177,29.6545,79.5341,Soybean,Maturity,Mild Stress,Rabi,2024
+178,30.5628,77.2507,Wheat,Vegetative,Moderate Stress,Rabi,2024
+179,29.8389,77.0778,Rice,Maturity,Moderate Stress,Kharif,2024
+180,31.0083,78.4411,Soybean,Vegetative,Mild Stress,Rabi,2024
+181,30.7028,77.8919,Cotton,Vegetative,Moderate Stress,Rabi,2024
+182,31.6521,77.314,Soybean,Seedling,Moderate Stress,Rabi,2024
+183,30.2429,79.3377,Soybean,Seedling,Mild Stress,Rabi,2024
+184,28.6636,79.6369,Rice,Seedling,Healthy,Rabi,2024
+185,29.3819,78.812,Cotton,Seedling,Healthy,Kharif,2024
+186,28.1292,77.5348,Rice,Flowering,Moderate Stress,Kharif,2024
+187,29.7368,79.9528,Rice,Flowering,Healthy,Kharif,2024
+188,31.5842,78.386,Wheat,Seedling,Mild Stress,Kharif,2024
+189,29.4016,79.8735,Cotton,Flowering,Moderate Stress,Kharif,2024
+190,28.3012,79.8762,Maize,Seedling,Mild Stress,Kharif,2024
+191,31.3569,78.9033,Soybean,Seedling,Healthy,Rabi,2024
+192,30.858,78.6711,Wheat,Maturity,Moderate Stress,Kharif,2024
+193,31.0507,80.3967,Maize,Flowering,Healthy,Kharif,2024
+194,31.7218,78.1302,Rice,Flowering,Healthy,Kharif,2024
+195,31.7637,79.8535,Wheat,Flowering,Mild Stress,Rabi,2024
+196,29.8394,78.309,Wheat,Seedling,Healthy,Rabi,2024
+197,28.1548,80.1849,Cotton,Vegetative,Mild Stress,Kharif,2024
+198,31.9688,77.3967,Rice,Seedling,Mild Stress,Kharif,2024
+199,28.5258,80.1898,Wheat,Flowering,Severe Stress,Kharif,2024
+200,31.2942,80.5735,Maize,Seedling,Severe Stress,Rabi,2024
+201,29.9235,78.3611,Maize,Maturity,Mild Stress,Kharif,2024
+202,28.9979,78.3289,Rice,Vegetative,Mild Stress,Rabi,2024
+203,31.8743,80.7405,Rice,Vegetative,Severe Stress,Rabi,2024
+204,30.136,80.2676,Soybean,Flowering,Moderate Stress,Rabi,2024
+205,29.5559,79.7576,Rice,Maturity,Mild Stress,Rabi,2024
+206,31.1334,77.8966,Soybean,Vegetative,Severe Stress,Rabi,2024
+207,29.2762,78.4963,Cotton,Maturity,Healthy,Rabi,2024
+208,31.5433,80.1533,Rice,Seedling,Severe Stress,Kharif,2024
+209,30.0115,80.8697,Cotton,Maturity,Severe Stress,Rabi,2024
+210,28.6397,79.5934,Wheat,Flowering,Healthy,Rabi,2024
+211,30.9873,78.6491,Maize,Seedling,Mild Stress,Rabi,2024
+212,31.606,77.5415,Cotton,Vegetative,Moderate Stress,Kharif,2024
+213,29.9187,79.3455,Maize,Maturity,Moderate Stress,Rabi,2024
+214,29.1043,78.7099,Rice,Seedling,Mild Stress,Kharif,2024
+215,28.1595,78.3226,Rice,Vegetative,Healthy,Rabi,2024
+216,29.9512,77.9458,Rice,Seedling,Healthy,Kharif,2024
+217,31.1584,78.4587,Wheat,Vegetative,Healthy,Kharif,2024
+218,28.5741,78.8579,Rice,Maturity,Healthy,Rabi,2024
+219,29.5948,77.3447,Rice,Vegetative,Healthy,Rabi,2024
+220,29.7873,78.1343,Soybean,Vegetative,Moderate Stress,Kharif,2024
+221,28.358,77.3695,Maize,Maturity,Healthy,Rabi,2024
+222,29.6582,79.4608,Cotton,Maturity,Healthy,Kharif,2024
+223,31.2103,79.1308,Cotton,Vegetative,Healthy,Rabi,2024
+224,28.0925,79.1182,Wheat,Flowering,Severe Stress,Kharif,2024
+225,31.865,78.0235,Soybean,Vegetative,Healthy,Rabi,2024
+226,28.2547,77.8003,Soybean,Maturity,Severe Stress,Kharif,2024
+227,29.8617,80.5772,Cotton,Flowering,Healthy,Kharif,2024
+228,30.5842,78.923,Cotton,Flowering,Moderate Stress,Kharif,2024
+229,30.9593,79.6861,Cotton,Flowering,Mild Stress,Rabi,2024
+230,31.3459,77.3337,Soybean,Seedling,Mild Stress,Rabi,2024
+231,28.3153,79.0028,Maize,Maturity,Mild Stress,Rabi,2024
+232,28.0935,79.6117,Maize,Maturity,Severe Stress,Rabi,2024
+233,30.6572,80.0613,Cotton,Vegetative,Healthy,Kharif,2024
+234,28.2226,80.2935,Rice,Seedling,Severe Stress,Rabi,2024
+235,31.0814,79.8737,Soybean,Seedling,Mild Stress,Kharif,2024
+236,30.0128,77.0452,Wheat,Flowering,Moderate Stress,Kharif,2024
+237,29.5359,78.8899,Rice,Maturity,Moderate Stress,Kharif,2024
+238,29.4872,77.1713,Wheat,Vegetative,Moderate Stress,Kharif,2024
+239,30.8396,79.8681,Soybean,Flowering,Mild Stress,Rabi,2024
+240,31.7391,79.3254,Soybean,Seedling,Healthy,Kharif,2024
+241,30.3615,80.4376,Maize,Vegetative,Severe Stress,Kharif,2024
+242,31.2513,78.2077,Maize,Maturity,Mild Stress,Rabi,2024
+243,31.7894,78.2798,Maize,Seedling,Mild Stress,Kharif,2024
+244,29.7208,77.0264,Wheat,Seedling,Mild Stress,Rabi,2024
+245,31.5972,78.1144,Cotton,Vegetative,Severe Stress,Rabi,2024
+246,30.0314,78.9106,Soybean,Maturity,Mild Stress,Kharif,2024
+247,29.6387,77.7259,Rice,Flowering,Moderate Stress,Kharif,2024
+248,31.0366,77.8378,Soybean,Flowering,Mild Stress,Rabi,2024
+249,30.8223,80.8884,Rice,Maturity,Healthy,Kharif,2024
+250,29.7039,77.0062,Cotton,Maturity,Moderate Stress,Rabi,2024
+251,29.2282,77.3898,Rice,Maturity,Mild Stress,Rabi,2024
+252,30.58,77.8422,Maize,Flowering,Mild Stress,Rabi,2024
+253,31.2369,77.4801,Soybean,Flowering,Healthy,Kharif,2024
+254,29.9708,78.4368,Soybean,Seedling,Healthy,Rabi,2024
+255,30.2541,77.5899,Maize,Maturity,Moderate Stress,Rabi,2024
+256,29.5111,80.25,Maize,Vegetative,Moderate Stress,Rabi,2024
+257,31.7845,78.5556,Maize,Maturity,Mild Stress,Kharif,2024
+258,30.6994,79.7498,Wheat,Flowering,Mild Stress,Kharif,2024
+259,30.5287,79.218,Soybean,Vegetative,Mild Stress,Rabi,2024
+260,28.3623,78.8632,Maize,Maturity,Mild Stress,Rabi,2024
+261,29.9315,80.8922,Soybean,Maturity,Mild Stress,Rabi,2024
+262,29.0491,77.9835,Rice,Vegetative,Healthy,Kharif,2024
+263,29.9409,79.0288,Wheat,Vegetative,Healthy,Rabi,2024
+264,29.2804,78.2946,Rice,Flowering,Mild Stress,Rabi,2024
+265,30.8883,80.4993,Soybean,Maturity,Mild Stress,Kharif,2024
+266,30.1093,80.119,Maize,Maturity,Healthy,Rabi,2024
+267,29.4138,77.9751,Wheat,Seedling,Healthy,Rabi,2024
+268,29.1119,79.6305,Soybean,Seedling,Moderate Stress,Kharif,2024
+269,29.5437,77.3126,Soybean,Maturity,Healthy,Kharif,2024
+270,28.6726,80.6449,Wheat,Maturity,Severe Stress,Rabi,2024
+271,31.3893,77.6347,Cotton,Maturity,Moderate Stress,Rabi,2024
+272,31.9346,78.5401,Rice,Maturity,Mild Stress,Rabi,2024
+273,29.4297,79.2696,Cotton,Seedling,Severe Stress,Rabi,2024
+274,30.1286,80.198,Rice,Maturity,Healthy,Rabi,2024
+275,31.8785,78.1651,Cotton,Vegetative,Moderate Stress,Rabi,2024
+276,29.8949,77.0041,Wheat,Maturity,Healthy,Kharif,2024
+277,31.4374,77.4058,Soybean,Maturity,Mild Stress,Rabi,2024
+278,31.246,79.578,Rice,Maturity,Moderate Stress,Rabi,2024
+279,31.3848,80.613,Wheat,Seedling,Healthy,Rabi,2024
+280,30.4213,77.3121,Wheat,Seedling,Mild Stress,Kharif,2024
+281,31.6641,77.9964,Wheat,Seedling,Mild Stress,Kharif,2024
+282,29.6909,77.3865,Soybean,Maturity,Mild Stress,Rabi,2024
+283,31.8872,80.9225,Rice,Flowering,Healthy,Kharif,2024
+284,30.0583,78.2004,Wheat,Vegetative,Mild Stress,Rabi,2024
+285,29.7922,77.0512,Rice,Flowering,Healthy,Kharif,2024
+286,28.8097,77.9743,Rice,Flowering,Moderate Stress,Kharif,2024
+287,29.3447,78.1019,Cotton,Seedling,Mild Stress,Rabi,2024
+288,29.1632,77.389,Rice,Vegetative,Healthy,Kharif,2024
+289,30.4127,79.376,Cotton,Flowering,Healthy,Rabi,2024
+290,30.8405,77.1324,Wheat,Seedling,Healthy,Rabi,2024
+291,31.8079,80.9132,Soybean,Flowering,Mild Stress,Rabi,2024
+292,31.4999,79.9462,Soybean,Flowering,Severe Stress,Rabi,2024
+293,30.9294,78.6943,Wheat,Flowering,Mild Stress,Kharif,2024
+294,28.2205,78.4345,Wheat,Vegetative,Severe Stress,Rabi,2024
+295,28.6129,80.1684,Cotton,Vegetative,Moderate Stress,Rabi,2024
+296,30.7737,77.9128,Rice,Maturity,Mild Stress,Rabi,2024
+297,28.2232,79.805,Wheat,Seedling,Severe Stress,Kharif,2024
+298,31.2614,77.1411,Wheat,Vegetative,Severe Stress,Rabi,2024
+299,30.0472,77.6913,Soybean,Flowering,Moderate Stress,Rabi,2024
+300,29.3091,78.9001,Soybean,Maturity,Severe Stress,Kharif,2024
+301,31.734,80.9442,Cotton,Maturity,Healthy,Rabi,2024
+302,28.7812,78.6326,Rice,Flowering,Moderate Stress,Rabi,2024
+303,30.873,79.9858,Wheat,Flowering,Severe Stress,Rabi,2024
+304,28.1334,78.244,Cotton,Seedling,Mild Stress,Kharif,2024
+305,31.0864,79.5903,Soybean,Maturity,Healthy,Kharif,2024
+306,30.0748,77.3029,Wheat,Maturity,Moderate Stress,Rabi,2024
+307,28.2842,77.6614,Maize,Maturity,Healthy,Kharif,2024
+308,31.9111,80.0853,Maize,Maturity,Healthy,Kharif,2024
+309,29.5213,79.1015,Wheat,Vegetative,Severe Stress,Kharif,2024
+310,31.9792,80.1005,Wheat,Flowering,Moderate Stress,Kharif,2024
+311,28.1632,79.0484,Maize,Vegetative,Severe Stress,Rabi,2024
+312,29.2675,79.3678,Maize,Maturity,Healthy,Rabi,2024
+313,30.2574,77.2818,Cotton,Flowering,Mild Stress,Rabi,2024
+314,31.1086,78.0334,Wheat,Vegetative,Healthy,Kharif,2024
+315,28.6528,79.3097,Cotton,Flowering,Healthy,Rabi,2024
+316,29.269,78.2041,Maize,Maturity,Healthy,Kharif,2024
+317,29.9707,80.8059,Rice,Maturity,Healthy,Kharif,2024
+318,29.4438,79.2935,Maize,Vegetative,Healthy,Rabi,2024
+319,31.0686,78.1462,Wheat,Flowering,Mild Stress,Rabi,2024
+320,28.0294,79.0771,Cotton,Vegetative,Mild Stress,Rabi,2024
+321,29.4235,80.0744,Wheat,Vegetative,Severe Stress,Rabi,2024
+322,28.582,79.4562,Soybean,Vegetative,Moderate Stress,Rabi,2024
+323,29.9515,80.4485,Maize,Vegetative,Mild Stress,Rabi,2024
+324,29.3187,80.3739,Cotton,Maturity,Healthy,Kharif,2024
+325,29.1491,78.3749,Soybean,Seedling,Healthy,Rabi,2024
+326,30.0318,77.9234,Rice,Seedling,Healthy,Rabi,2024
+327,30.3827,80.3855,Soybean,Vegetative,Mild Stress,Rabi,2024
+328,30.8835,79.5514,Cotton,Seedling,Moderate Stress,Rabi,2024
+329,31.6564,78.8852,Maize,Maturity,Severe Stress,Kharif,2024
+330,30.1464,77.931,Soybean,Seedling,Mild Stress,Rabi,2024
+331,31.9752,80.0518,Cotton,Vegetative,Severe Stress,Rabi,2024
+332,29.0452,80.3295,Cotton,Vegetative,Mild Stress,Rabi,2024
+333,28.2896,78.5679,Rice,Vegetative,Mild Stress,Kharif,2024
+334,28.4115,78.2435,Soybean,Maturity,Mild Stress,Rabi,2024
+335,29.5487,79.0547,Wheat,Seedling,Moderate Stress,Kharif,2024
+336,29.6573,79.1111,Rice,Seedling,Healthy,Rabi,2024
+337,31.8214,78.3342,Rice,Maturity,Healthy,Rabi,2024
+338,28.0136,78.2321,Soybean,Vegetative,Severe Stress,Kharif,2024
+339,30.7118,80.7229,Cotton,Vegetative,Severe Stress,Rabi,2024
+340,28.2912,80.2077,Wheat,Seedling,Mild Stress,Kharif,2024
+341,30.168,79.6037,Rice,Flowering,Healthy,Rabi,2024
+342,30.1706,79.7346,Cotton,Vegetative,Healthy,Rabi,2024
+343,29.8111,80.3104,Maize,Seedling,Healthy,Kharif,2024
+344,28.7523,80.3243,Wheat,Vegetative,Severe Stress,Kharif,2024
+345,30.503,78.0264,Rice,Seedling,Healthy,Rabi,2024
+346,31.7653,80.8878,Rice,Flowering,Healthy,Rabi,2024
+347,29.7328,78.4179,Soybean,Vegetative,Mild Stress,Rabi,2024
+348,31.9876,78.1934,Rice,Seedling,Healthy,Rabi,2024
+349,28.3538,80.5865,Maize,Maturity,Healthy,Kharif,2024
+350,30.9397,79.717,Soybean,Vegetative,Healthy,Rabi,2024
+351,30.7588,80.4997,Rice,Seedling,Mild Stress,Rabi,2024
+352,31.1838,79.6674,Maize,Vegetative,Moderate Stress,Kharif,2024
+353,29.7789,80.579,Maize,Maturity,Healthy,Rabi,2024
+354,28.3736,80.1425,Soybean,Flowering,Mild Stress,Rabi,2024
+355,29.6739,77.6485,Rice,Seedling,Healthy,Rabi,2024
+356,28.4249,80.9762,Maize,Maturity,Moderate Stress,Kharif,2024
+357,28.9523,77.4631,Soybean,Vegetative,Mild Stress,Kharif,2024
+358,31.8812,79.7956,Maize,Seedling,Moderate Stress,Kharif,2024
+359,28.1468,80.974,Rice,Maturity,Severe Stress,Kharif,2024
+360,31.4127,80.3843,Cotton,Maturity,Healthy,Kharif,2024
+361,29.4675,78.369,Maize,Flowering,Healthy,Kharif,2024
+362,29.4537,77.1553,Wheat,Flowering,Healthy,Kharif,2024
+363,30.342,79.2707,Wheat,Seedling,Healthy,Rabi,2024
+364,28.8759,80.5563,Wheat,Seedling,Moderate Stress,Rabi,2024
+365,28.3567,80.8067,Soybean,Seedling,Moderate Stress,Rabi,2024
+366,31.0705,79.0952,Cotton,Flowering,Healthy,Rabi,2024
+367,31.5901,79.9754,Maize,Flowering,Mild Stress,Kharif,2024
+368,30.2847,79.7637,Cotton,Seedling,Moderate Stress,Rabi,2024
+369,28.706,79.9945,Cotton,Vegetative,Moderate Stress,Rabi,2024
+370,28.8546,77.9231,Cotton,Maturity,Healthy,Rabi,2024
+371,30.0207,78.8857,Rice,Vegetative,Mild Stress,Kharif,2024
+372,28.9239,80.0922,Maize,Flowering,Mild Stress,Rabi,2024
+373,29.5459,80.6424,Maize,Vegetative,Moderate Stress,Kharif,2024
+374,28.8006,78.2306,Cotton,Vegetative,Mild Stress,Rabi,2024
+375,28.0401,80.4832,Maize,Vegetative,Healthy,Rabi,2024
+376,29.9963,79.0137,Cotton,Maturity,Healthy,Rabi,2024
+377,28.7202,78.5536,Maize,Maturity,Healthy,Kharif,2024
+378,29.4842,79.9974,Cotton,Seedling,Moderate Stress,Rabi,2024
+379,29.3078,78.1973,Cotton,Vegetative,Healthy,Rabi,2024
+380,29.5275,77.999,Wheat,Flowering,Mild Stress,Rabi,2024
+381,31.6031,79.5682,Cotton,Flowering,Healthy,Kharif,2024
+382,30.104,79.2455,Soybean,Vegetative,Severe Stress,Kharif,2024
+383,30.4012,78.0484,Soybean,Flowering,Healthy,Rabi,2024
+384,31.1703,78.1013,Rice,Maturity,Healthy,Rabi,2024
+385,31.0138,79.257,Rice,Maturity,Moderate Stress,Rabi,2024
+386,29.4139,78.3707,Soybean,Maturity,Mild Stress,Kharif,2024
+387,29.9758,77.6528,Maize,Flowering,Healthy,Kharif,2024
+388,28.7411,78.9804,Cotton,Maturity,Moderate Stress,Rabi,2024
+389,29.4719,77.1267,Maize,Vegetative,Healthy,Kharif,2024
+390,28.2858,79.5473,Soybean,Vegetative,Moderate Stress,Rabi,2024
+391,28.1005,77.7589,Maize,Maturity,Severe Stress,Rabi,2024
+392,30.0305,77.8099,Rice,Flowering,Healthy,Kharif,2024
+393,30.9987,79.2077,Rice,Flowering,Moderate Stress,Kharif,2024
+394,31.1768,79.8202,Rice,Flowering,Mild Stress,Rabi,2024
+395,31.1691,77.889,Wheat,Seedling,Moderate Stress,Kharif,2024
+396,29.2368,79.5515,Cotton,Seedling,Healthy,Rabi,2024
+397,29.3541,77.2526,Wheat,Flowering,Healthy,Kharif,2024
+398,29.3723,80.2612,Soybean,Seedling,Mild Stress,Kharif,2024
+399,29.8642,78.2441,Soybean,Seedling,Mild Stress,Kharif,2024
+400,29.9336,80.2361,Rice,Flowering,Healthy,Rabi,2024
+401,28.0219,79.097,Soybean,Maturity,Healthy,Rabi,2024
+402,31.1838,80.8285,Wheat,Seedling,Mild Stress,Kharif,2024
+403,31.421,77.293,Soybean,Maturity,Severe Stress,Rabi,2024
+404,30.0823,77.5287,Cotton,Vegetative,Moderate Stress,Kharif,2024
+405,28.8141,79.4848,Rice,Flowering,Healthy,Rabi,2024
+406,28.9538,78.264,Wheat,Flowering,Moderate Stress,Rabi,2024
+407,29.1398,79.9831,Rice,Maturity,Moderate Stress,Rabi,2024
+408,28.7253,78.1357,Cotton,Maturity,Moderate Stress,Kharif,2024
+409,29.2076,80.6132,Wheat,Maturity,Healthy,Kharif,2024
+410,30.9233,77.6048,Rice,Flowering,Mild Stress,Kharif,2024
+411,28.1406,77.4472,Cotton,Flowering,Moderate Stress,Kharif,2024
+412,31.0002,77.7854,Maize,Vegetative,Healthy,Rabi,2024
+413,28.9725,80.9864,Soybean,Seedling,Moderate Stress,Rabi,2024
+414,30.3091,79.5434,Soybean,Seedling,Healthy,Kharif,2024
+415,31.0277,79.7925,Maize,Vegetative,Healthy,Rabi,2024
+416,28.9638,79.7264,Wheat,Seedling,Mild Stress,Kharif,2024
+417,31.272,78.8603,Wheat,Maturity,Mild Stress,Rabi,2024
+418,30.081,78.8963,Wheat,Vegetative,Mild Stress,Rabi,2024
+419,29.0408,77.4176,Cotton,Seedling,Healthy,Rabi,2024
+420,31.7103,79.4097,Cotton,Maturity,Moderate Stress,Rabi,2024
+421,30.6795,78.3485,Maize,Maturity,Healthy,Rabi,2024
+422,30.5281,79.9234,Rice,Vegetative,Healthy,Rabi,2024
+423,30.6415,80.1088,Maize,Seedling,Severe Stress,Kharif,2024
+424,31.2122,78.4927,Rice,Maturity,Mild Stress,Kharif,2024
+425,31.9722,77.1373,Wheat,Seedling,Healthy,Kharif,2024
+426,29.6859,78.9576,Rice,Maturity,Mild Stress,Rabi,2024
+427,30.8011,79.5032,Cotton,Flowering,Healthy,Kharif,2024
+428,28.5031,77.6836,Rice,Maturity,Severe Stress,Rabi,2024
+429,28.7995,77.3307,Soybean,Flowering,Mild Stress,Kharif,2024
+430,29.2298,79.7374,Maize,Flowering,Healthy,Rabi,2024
+431,28.2349,78.8168,Maize,Flowering,Mild Stress,Kharif,2024
+432,28.2821,79.0401,Maize,Seedling,Healthy,Kharif,2024
+433,31.4811,78.5816,Cotton,Flowering,Moderate Stress,Kharif,2024
+434,28.8953,78.046,Rice,Maturity,Moderate Stress,Kharif,2024
+435,28.2896,78.8431,Maize,Maturity,Severe Stress,Kharif,2024
+436,31.9796,79.6198,Maize,Maturity,Mild Stress,Kharif,2024
+437,28.674,77.4382,Rice,Flowering,Healthy,Rabi,2024
+438,31.4742,80.653,Maize,Flowering,Severe Stress,Rabi,2024
+439,31.4011,78.9597,Wheat,Maturity,Healthy,Rabi,2024
+440,29.7026,79.7216,Maize,Seedling,Healthy,Rabi,2024
+441,31.8717,78.7084,Soybean,Vegetative,Healthy,Kharif,2024
+442,28.9565,79.6001,Soybean,Maturity,Healthy,Rabi,2024
+443,30.193,77.3683,Maize,Seedling,Mild Stress,Rabi,2024
+444,29.7857,79.2239,Rice,Seedling,Moderate Stress,Rabi,2024
+445,30.181,79.7107,Cotton,Maturity,Severe Stress,Kharif,2024
+446,29.2228,79.0277,Rice,Vegetative,Moderate Stress,Kharif,2024
+447,31.4663,78.0845,Wheat,Vegetative,Severe Stress,Kharif,2024
+448,30.7559,78.6316,Rice,Seedling,Severe Stress,Kharif,2024
+449,30.4917,80.2528,Maize,Vegetative,Healthy,Kharif,2024
+450,29.7112,78.0936,Cotton,Flowering,Healthy,Kharif,2024
+451,29.5759,78.2436,Wheat,Vegetative,Severe Stress,Kharif,2024
+452,31.0192,79.2507,Soybean,Maturity,Moderate Stress,Rabi,2024
+453,31.5916,77.8953,Wheat,Flowering,Severe Stress,Rabi,2024
+454,30.3133,79.9815,Rice,Seedling,Healthy,Rabi,2024
+455,28.936,77.2386,Cotton,Seedling,Healthy,Kharif,2024
+456,31.7557,78.3494,Rice,Maturity,Healthy,Kharif,2024
+457,30.8294,79.0246,Cotton,Vegetative,Mild Stress,Kharif,2024
+458,30.6509,77.2197,Soybean,Flowering,Mild Stress,Rabi,2024
+459,30.014,80.713,Rice,Vegetative,Mild Stress,Rabi,2024
+460,31.7576,79.541,Cotton,Flowering,Mild Stress,Kharif,2024
+461,29.7334,78.8232,Maize,Flowering,Severe Stress,Rabi,2024
+462,30.6472,78.7867,Cotton,Flowering,Moderate Stress,Rabi,2024
+463,31.1075,78.1522,Wheat,Vegetative,Severe Stress,Rabi,2024
+464,31.5689,78.3803,Maize,Vegetative,Severe Stress,Kharif,2024
+465,30.2403,78.3957,Rice,Seedling,Healthy,Rabi,2024
+466,29.7472,79.6706,Soybean,Flowering,Moderate Stress,Rabi,2024
+467,31.0365,79.6717,Wheat,Maturity,Healthy,Kharif,2024
+468,31.379,79.8386,Soybean,Flowering,Mild Stress,Kharif,2024
+469,29.2051,77.8778,Maize,Flowering,Moderate Stress,Kharif,2024
+470,31.9202,77.0361,Wheat,Vegetative,Moderate Stress,Rabi,2024
+471,30.7478,77.7814,Maize,Maturity,Mild Stress,Rabi,2024
+472,30.2214,78.9144,Soybean,Vegetative,Mild Stress,Rabi,2024
+473,29.7324,77.2377,Cotton,Seedling,Severe Stress,Rabi,2024
+474,29.5586,78.8779,Rice,Seedling,Moderate Stress,Kharif,2024
+475,28.0782,78.68,Maize,Vegetative,Severe Stress,Rabi,2024
+476,28.3794,77.0607,Maize,Seedling,Mild Stress,Rabi,2024
+477,31.1196,77.7436,Rice,Seedling,Moderate Stress,Rabi,2024
+478,28.4193,77.9716,Maize,Vegetative,Healthy,Kharif,2024
+479,30.7142,79.3592,Wheat,Flowering,Severe Stress,Rabi,2024
+480,28.5616,79.4782,Maize,Seedling,Moderate Stress,Rabi,2024
+481,31.4885,78.3209,Wheat,Seedling,Severe Stress,Rabi,2024
+482,30.4615,79.016,Wheat,Seedling,Mild Stress,Rabi,2024
+483,31.9498,77.5898,Soybean,Seedling,Healthy,Rabi,2024
+484,29.2657,79.8559,Soybean,Vegetative,Healthy,Rabi,2024
+485,31.9677,79.6562,Rice,Vegetative,Healthy,Rabi,2024
+486,31.9744,80.0164,Soybean,Flowering,Healthy,Kharif,2024
+487,31.3898,77.1714,Rice,Maturity,Mild Stress,Rabi,2024
+488,29.8447,77.7338,Cotton,Flowering,Healthy,Kharif,2024
+489,29.7572,78.1421,Cotton,Seedling,Mild Stress,Rabi,2024
+490,30.9974,78.6611,Rice,Seedling,Moderate Stress,Rabi,2024
+491,29.9324,77.9442,Wheat,Flowering,Moderate Stress,Rabi,2024
+492,30.3362,77.2472,Maize,Seedling,Healthy,Kharif,2024
+493,31.6776,77.6348,Wheat,Seedling,Mild Stress,Kharif,2024
+494,28.8991,79.9216,Cotton,Maturity,Mild Stress,Kharif,2024
+495,28.1085,80.4349,Soybean,Flowering,Healthy,Rabi,2024
+496,29.0233,78.6936,Rice,Maturity,Healthy,Kharif,2024
+497,31.0379,77.2348,Rice,Vegetative,Healthy,Kharif,2024
+498,30.1568,79.41,Soybean,Seedling,Mild Stress,Kharif,2024
+499,30.2785,79.8963,Maize,Flowering,Moderate Stress,Kharif,2024
+500,28.9689,80.9834,Soybean,Seedling,Healthy,Rabi,2024
+501,30.318,79.0056,Soybean,Maturity,Healthy,Kharif,2024
+502,29.6503,79.9493,Wheat,Seedling,Mild Stress,Kharif,2024
+503,28.5327,80.9087,Wheat,Seedling,Mild Stress,Kharif,2024
+504,31.576,78.8357,Rice,Vegetative,Healthy,Kharif,2024
+505,30.9583,79.316,Rice,Seedling,Healthy,Kharif,2024
+506,29.0471,77.8564,Wheat,Vegetative,Mild Stress,Rabi,2024
+507,29.5805,77.9558,Maize,Seedling,Severe Stress,Kharif,2024
+508,31.3062,78.6013,Cotton,Maturity,Healthy,Kharif,2024
+509,31.966,78.437,Maize,Flowering,Healthy,Rabi,2024
+510,28.3803,79.3519,Wheat,Vegetative,Healthy,Rabi,2024
+511,29.6248,80.6724,Maize,Maturity,Healthy,Rabi,2024
+512,29.3928,77.8152,Soybean,Maturity,Healthy,Kharif,2024
+513,28.4609,77.2958,Rice,Maturity,Healthy,Kharif,2024
+514,28.8682,79.4413,Rice,Vegetative,Severe Stress,Kharif,2024
+515,29.092,78.3759,Soybean,Maturity,Mild Stress,Kharif,2024
+516,28.2366,78.1435,Rice,Seedling,Severe Stress,Rabi,2024
+517,30.5049,77.3974,Maize,Flowering,Moderate Stress,Kharif,2024
+518,30.8722,80.6076,Cotton,Seedling,Moderate Stress,Rabi,2024
+519,29.3347,80.2517,Soybean,Maturity,Mild Stress,Rabi,2024
+520,30.2937,77.7051,Soybean,Vegetative,Severe Stress,Kharif,2024
+521,28.8951,80.6996,Maize,Maturity,Healthy,Kharif,2024
+522,29.3857,78.106,Soybean,Seedling,Severe Stress,Rabi,2024
+523,29.9228,78.5262,Soybean,Maturity,Mild Stress,Rabi,2024
+524,29.2807,79.1277,Soybean,Seedling,Healthy,Rabi,2024
+525,28.1445,80.8594,Rice,Flowering,Severe Stress,Kharif,2024
+526,29.125,77.6838,Rice,Flowering,Moderate Stress,Rabi,2024
+527,30.9506,77.1637,Rice,Maturity,Moderate Stress,Kharif,2024
+528,30.9644,78.2923,Wheat,Maturity,Mild Stress,Kharif,2024
+529,29.2837,80.8949,Soybean,Flowering,Moderate Stress,Rabi,2024
+530,29.1376,77.4401,Cotton,Seedling,Severe Stress,Kharif,2024
+531,28.1675,80.2145,Cotton,Maturity,Moderate Stress,Rabi,2024
+532,29.276,80.8264,Rice,Flowering,Healthy,Rabi,2024
+533,31.329,78.5579,Maize,Seedling,Moderate Stress,Rabi,2024
+534,30.5524,80.4781,Soybean,Maturity,Mild Stress,Rabi,2024
+535,28.7148,80.6195,Cotton,Vegetative,Mild Stress,Kharif,2024
+536,28.1302,78.8713,Soybean,Flowering,Healthy,Rabi,2024
+537,29.6152,77.5927,Wheat,Seedling,Moderate Stress,Kharif,2024
+538,31.6132,77.2124,Maize,Seedling,Healthy,Kharif,2024
+539,28.7607,78.9964,Wheat,Maturity,Healthy,Rabi,2024
+540,28.8093,79.9067,Cotton,Flowering,Moderate Stress,Kharif,2024
+541,31.8655,80.863,Soybean,Vegetative,Severe Stress,Rabi,2024
+542,28.2729,78.6725,Rice,Flowering,Moderate Stress,Rabi,2024
+543,31.5818,78.1892,Rice,Flowering,Moderate Stress,Kharif,2024
+544,30.9045,78.8022,Soybean,Flowering,Mild Stress,Rabi,2024
+545,31.0176,77.2703,Wheat,Maturity,Moderate Stress,Kharif,2024
+546,28.0796,80.7933,Cotton,Flowering,Healthy,Rabi,2024
+547,30.8743,80.274,Wheat,Maturity,Severe Stress,Rabi,2024
+548,29.8048,80.0004,Soybean,Maturity,Healthy,Kharif,2024
+549,30.5351,77.0883,Rice,Vegetative,Healthy,Kharif,2024
+550,29.7972,80.7166,Wheat,Maturity,Healthy,Rabi,2024
+551,29.0931,78.0652,Maize,Vegetative,Severe Stress,Rabi,2024
+552,29.9693,78.3039,Soybean,Flowering,Healthy,Kharif,2024
+553,30.7047,77.4571,Cotton,Flowering,Healthy,Rabi,2024
+554,29.3619,78.2055,Maize,Seedling,Healthy,Rabi,2024
+555,28.7369,79.3264,Wheat,Maturity,Healthy,Kharif,2024
+556,28.8446,80.0918,Soybean,Seedling,Healthy,Kharif,2024
+557,31.7773,77.8237,Maize,Seedling,Severe Stress,Kharif,2024
+558,30.1816,78.9973,Wheat,Vegetative,Mild Stress,Rabi,2024
+559,31.4357,78.4329,Cotton,Seedling,Mild Stress,Rabi,2024
+560,30.2843,79.1892,Wheat,Flowering,Severe Stress,Kharif,2024
+561,31.9607,79.2651,Soybean,Maturity,Healthy,Kharif,2024
+562,29.0483,78.7763,Cotton,Flowering,Healthy,Kharif,2024
+563,30.635,77.2478,Maize,Maturity,Healthy,Rabi,2024
+564,28.2601,78.8254,Wheat,Maturity,Severe Stress,Kharif,2024
+565,30.6105,80.6038,Cotton,Maturity,Healthy,Kharif,2024
+566,30.8634,80.2871,Cotton,Vegetative,Healthy,Rabi,2024
+567,28.7286,79.7539,Wheat,Seedling,Healthy,Kharif,2024
+568,30.0223,77.0337,Soybean,Vegetative,Healthy,Kharif,2024
+569,28.8511,78.0837,Soybean,Seedling,Healthy,Kharif,2024
+570,30.9037,80.0237,Wheat,Seedling,Moderate Stress,Rabi,2024
+571,29.4715,80.0977,Soybean,Seedling,Moderate Stress,Rabi,2024
+572,29.0981,79.6642,Wheat,Maturity,Healthy,Rabi,2024
+573,30.5522,79.6173,Cotton,Flowering,Mild Stress,Rabi,2024
+574,30.3791,78.9196,Rice,Maturity,Healthy,Kharif,2024
+575,30.298,78.3769,Maize,Seedling,Mild Stress,Kharif,2024
+576,30.5558,79.1645,Maize,Vegetative,Moderate Stress,Rabi,2024
+577,28.6479,78.8551,Cotton,Maturity,Severe Stress,Rabi,2024
+578,29.299,78.5155,Rice,Seedling,Moderate Stress,Rabi,2024
+579,29.735,80.2841,Wheat,Maturity,Healthy,Rabi,2024
+580,29.5026,78.208,Wheat,Vegetative,Mild Stress,Kharif,2024
+581,30.8078,77.2251,Rice,Vegetative,Healthy,Kharif,2024
+582,31.6969,77.7054,Cotton,Flowering,Severe Stress,Rabi,2024
+583,28.3905,79.0134,Cotton,Seedling,Mild Stress,Rabi,2024
+584,31.9402,77.9831,Soybean,Flowering,Mild Stress,Rabi,2024
+585,31.4683,78.0219,Cotton,Flowering,Healthy,Rabi,2024
+586,30.5498,77.9083,Soybean,Maturity,Severe Stress,Kharif,2024
+587,28.4035,77.9586,Maize,Maturity,Severe Stress,Rabi,2024
+588,28.8205,78.3023,Maize,Flowering,Mild Stress,Kharif,2024
+589,28.5571,78.3117,Wheat,Maturity,Moderate Stress,Kharif,2024
+590,31.4419,80.3363,Soybean,Seedling,Mild Stress,Rabi,2024
+591,31.1975,77.1234,Soybean,Maturity,Severe Stress,Rabi,2024
+592,30.1964,79.7069,Cotton,Flowering,Healthy,Rabi,2024
+593,30.6402,79.8422,Maize,Maturity,Mild Stress,Rabi,2024
+594,31.3155,77.1493,Maize,Seedling,Moderate Stress,Rabi,2024
+595,30.6795,77.938,Wheat,Maturity,Healthy,Kharif,2024
+596,29.0377,78.306,Wheat,Flowering,Severe Stress,Rabi,2024
+597,28.8714,80.8423,Soybean,Seedling,Healthy,Rabi,2024
+598,30.167,77.9303,Wheat,Seedling,Moderate Stress,Kharif,2024
+599,29.4652,79.7825,Cotton,Flowering,Severe Stress,Kharif,2024
+600,29.9917,80.2526,Rice,Seedling,Healthy,Kharif,2024
+601,28.8487,77.5391,Rice,Maturity,Healthy,Rabi,2024
+602,29.3268,80.1311,Cotton,Seedling,Healthy,Rabi,2024
+603,31.3066,79.1293,Maize,Seedling,Healthy,Kharif,2024
+604,30.3512,78.0912,Maize,Vegetative,Mild Stress,Kharif,2024
+605,31.3603,80.9156,Maize,Vegetative,Healthy,Rabi,2024
+606,31.638,78.0335,Maize,Flowering,Healthy,Rabi,2024
+607,29.1448,78.8346,Rice,Seedling,Healthy,Kharif,2024
+608,30.9724,77.9835,Cotton,Flowering,Healthy,Rabi,2024
+609,28.3554,79.8934,Maize,Seedling,Healthy,Kharif,2024
+610,29.2081,80.8039,Wheat,Maturity,Mild Stress,Kharif,2024
+611,30.1445,77.9955,Maize,Vegetative,Moderate Stress,Kharif,2024
+612,30.2165,78.3847,Maize,Vegetative,Healthy,Rabi,2024
+613,31.7777,80.8205,Wheat,Vegetative,Mild Stress,Kharif,2024
+614,28.9529,77.6422,Maize,Seedling,Healthy,Kharif,2024
+615,29.9868,78.0459,Maize,Seedling,Mild Stress,Rabi,2024
+616,31.1486,77.9357,Rice,Vegetative,Healthy,Rabi,2024
+617,31.3464,77.1171,Cotton,Vegetative,Healthy,Kharif,2024
+618,29.1493,79.5664,Rice,Seedling,Healthy,Rabi,2024
+619,28.8238,77.356,Rice,Maturity,Healthy,Kharif,2024
+620,29.8292,80.5789,Cotton,Flowering,Mild Stress,Rabi,2024
+621,29.9291,79.0303,Rice,Maturity,Moderate Stress,Kharif,2024
+622,31.6833,78.3784,Cotton,Seedling,Healthy,Kharif,2024
+623,30.2549,78.3673,Soybean,Flowering,Healthy,Kharif,2024
+624,30.2518,79.0813,Cotton,Flowering,Moderate Stress,Rabi,2024
+625,28.6089,78.3171,Maize,Flowering,Mild Stress,Kharif,2024
+626,30.6896,80.3359,Cotton,Maturity,Healthy,Rabi,2024
+627,29.9752,78.9388,Soybean,Flowering,Healthy,Kharif,2024
+628,30.2571,80.2226,Rice,Vegetative,Healthy,Kharif,2024
+629,30.2681,80.9751,Wheat,Flowering,Mild Stress,Rabi,2024
+630,31.9286,80.9911,Cotton,Flowering,Healthy,Kharif,2024
+631,29.1911,79.7993,Rice,Flowering,Severe Stress,Kharif,2024
+632,30.6128,77.6356,Rice,Seedling,Healthy,Rabi,2024
+633,29.772,80.8883,Maize,Flowering,Healthy,Kharif,2024
+634,28.2711,78.4355,Rice,Vegetative,Severe Stress,Kharif,2024
+635,31.3282,77.1782,Rice,Flowering,Mild Stress,Kharif,2024
+636,31.6484,78.6064,Maize,Vegetative,Healthy,Rabi,2024
+637,31.7986,78.1097,Cotton,Seedling,Moderate Stress,Rabi,2024
+638,31.4305,79.2304,Maize,Vegetative,Moderate Stress,Rabi,2024
+639,30.6531,77.8469,Soybean,Seedling,Moderate Stress,Kharif,2024
+640,31.4333,77.6895,Rice,Vegetative,Severe Stress,Rabi,2024
+641,29.3716,77.1153,Cotton,Vegetative,Severe Stress,Rabi,2024
+642,28.7563,80.6172,Cotton,Seedling,Healthy,Kharif,2024
+643,29.6787,80.455,Soybean,Seedling,Healthy,Kharif,2024
+644,31.3206,77.9643,Maize,Flowering,Moderate Stress,Rabi,2024
+645,28.965,78.8886,Cotton,Maturity,Moderate Stress,Kharif,2024
+646,30.7741,79.7923,Cotton,Maturity,Healthy,Rabi,2024
+647,30.2719,80.7543,Wheat,Maturity,Moderate Stress,Kharif,2024
+648,31.7482,79.6792,Soybean,Maturity,Moderate Stress,Rabi,2024
+649,29.0152,80.7677,Cotton,Flowering,Severe Stress,Rabi,2024
+650,30.9675,78.4527,Rice,Flowering,Healthy,Rabi,2024
+651,31.0655,79.5851,Wheat,Maturity,Mild Stress,Rabi,2024
+652,30.8887,80.5674,Wheat,Maturity,Severe Stress,Rabi,2024
+653,31.4368,77.3888,Cotton,Seedling,Mild Stress,Rabi,2024
+654,30.5201,79.0399,Rice,Maturity,Severe Stress,Kharif,2024
+655,30.2986,80.5741,Cotton,Maturity,Healthy,Rabi,2024
+656,31.7663,77.4731,Cotton,Flowering,Healthy,Kharif,2024
+657,29.9558,80.0918,Cotton,Vegetative,Mild Stress,Rabi,2024
+658,30.3002,78.9329,Maize,Vegetative,Mild Stress,Kharif,2024
+659,31.7347,77.2921,Maize,Flowering,Healthy,Kharif,2024
+660,31.7368,80.575,Cotton,Flowering,Moderate Stress,Rabi,2024
+661,31.0382,78.8988,Cotton,Maturity,Healthy,Kharif,2024
+662,29.2749,79.034,Wheat,Vegetative,Mild Stress,Rabi,2024
+663,30.4123,77.1967,Wheat,Seedling,Healthy,Rabi,2024
+664,31.7558,79.4033,Cotton,Vegetative,Mild Stress,Kharif,2024
+665,31.1409,78.5254,Rice,Vegetative,Severe Stress,Kharif,2024
+666,30.2996,78.717,Cotton,Flowering,Moderate Stress,Kharif,2024
+667,29.641,80.5624,Maize,Vegetative,Moderate Stress,Rabi,2024
+668,31.3877,79.158,Soybean,Vegetative,Mild Stress,Rabi,2024
+669,28.6226,77.2499,Cotton,Maturity,Moderate Stress,Rabi,2024
+670,28.7521,79.5972,Soybean,Seedling,Moderate Stress,Rabi,2024
+671,28.2911,80.6366,Cotton,Maturity,Moderate Stress,Rabi,2024
+672,29.7251,77.0015,Rice,Maturity,Healthy,Rabi,2024
+673,29.0576,80.3296,Soybean,Seedling,Mild Stress,Rabi,2024
+674,30.3536,78.3698,Wheat,Flowering,Healthy,Rabi,2024
+675,28.1564,79.622,Cotton,Seedling,Moderate Stress,Rabi,2024
+676,29.3348,78.1129,Cotton,Flowering,Severe Stress,Rabi,2024
+677,31.8891,79.9797,Rice,Flowering,Healthy,Kharif,2024
+678,28.5954,79.87,Wheat,Vegetative,Mild Stress,Rabi,2024
+679,29.9377,77.6764,Soybean,Maturity,Severe Stress,Kharif,2024
+680,28.2741,79.915,Cotton,Seedling,Moderate Stress,Kharif,2024
+681,28.1798,77.514,Cotton,Vegetative,Healthy,Kharif,2024
+682,29.7311,77.8581,Cotton,Maturity,Moderate Stress,Kharif,2024
+683,29.3131,78.5398,Cotton,Maturity,Moderate Stress,Rabi,2024
+684,31.4605,80.5084,Soybean,Seedling,Healthy,Rabi,2024
+685,31.4514,77.5865,Cotton,Maturity,Moderate Stress,Kharif,2024
+686,28.9888,79.7063,Cotton,Seedling,Severe Stress,Rabi,2024
+687,31.8752,77.0062,Rice,Seedling,Mild Stress,Rabi,2024
+688,28.7306,79.4486,Cotton,Seedling,Healthy,Kharif,2024
+689,30.7685,78.5516,Soybean,Flowering,Healthy,Kharif,2024
+690,30.5555,78.4642,Rice,Maturity,Mild Stress,Rabi,2024
+691,29.2145,78.7138,Maize,Flowering,Mild Stress,Rabi,2024
+692,28.8446,80.8329,Cotton,Maturity,Moderate Stress,Kharif,2024
+693,29.6987,79.0477,Cotton,Flowering,Severe Stress,Rabi,2024
+694,29.0466,80.1822,Rice,Maturity,Severe Stress,Kharif,2024
+695,31.4083,77.733,Cotton,Vegetative,Healthy,Kharif,2024
+696,30.1032,78.6987,Maize,Maturity,Healthy,Rabi,2024
+697,29.2587,78.4905,Cotton,Maturity,Moderate Stress,Kharif,2024
+698,29.6984,77.9605,Maize,Vegetative,Severe Stress,Kharif,2024
+699,28.1583,78.9908,Cotton,Seedling,Severe Stress,Rabi,2024
